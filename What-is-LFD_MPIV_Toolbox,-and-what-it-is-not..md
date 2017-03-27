@@ -14,4 +14,4 @@ The toolbox can't:
 - import other type of images
 - any other thing which is not listed above
 
-The toolbox has been hacked from the [PIVlab Toolbox](fnuh), which would probably be a better choise for a general purpose PIV tool.
+The toolbox has been hacked from the [PIVlab Toolbox](http://pivlab.blogspot.com), which would probably be a better choise for a general purpose PIV tool.
