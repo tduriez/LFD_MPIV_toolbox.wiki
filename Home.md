@@ -7,7 +7,7 @@ Here is a quick access list:
 
 1 [Copyright and License](https://github.com/tduriez/LFD_MPIV_toolbox/wiki/Copyright-and-License)
 
-2 What is LFD_MPIV_Toolbox (and what it is not).
+2 [What is LFD_MPIV_Toolbox (and what it is not)](https://github.com/tduriez/LFD_MPIV_toolbox/wiki/What-is-LFD_MPIV_Toolbox,-and-what-it-is-not.).
 
 3 Installing
 
