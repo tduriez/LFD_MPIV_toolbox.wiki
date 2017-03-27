@@ -9,7 +9,7 @@ Here is a quick access list:
 
 2 [What is LFD_MPIV_Toolbox (and what it is not)](https://github.com/tduriez/LFD_MPIV_toolbox/wiki/What-is-LFD_MPIV_Toolbox,-and-what-it-is-not.).
 
-3 Installing
+3 [Installing](https://github.com/tduriez/LFD_MPIV_toolbox/wiki/Installation)
 
 4 Quick start
 
