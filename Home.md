@@ -11,7 +11,7 @@ Here is a quick access list:
 
 3 [Installing](https://github.com/tduriez/LFD_MPIV_toolbox/wiki/Installation)
 
-4 Quick start
+4 [Quick start](https://github.com/tduriez/LFD_MPIV_toolbox/wiki/Quick-start)
 
 5 Getting more help
 
