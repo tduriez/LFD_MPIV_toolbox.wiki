@@ -3,6 +3,7 @@
 By default LFD_MPIV achieves a cumulative cross-correlation with 3 passes at 64x64, 32x32 and 16x16 interrogation windows sizes (pixels).
 So if you have a CXD file (if not download the test directory), you will be returned a single data structure containing the flow-field obtained by averaging all cross-correlation. If the CXD file is named `my_cxd_file.cxd`, then you can obtain a result by typing:
 
+
 `data=LFD_MPIV_CommandLine(my_cxd_file.cxd);`
 
 Also a mat-file named with the date and time `-data.mat` will be created.
@@ -45,6 +46,10 @@ Note that all information necessary to treat each CXD file is included in the op
 
 # Achieve a tomography
 
+Just make sure all CXD files belonging tp the same 3D data set have the same export name and the correct height value. When selecting multiple CXD files, you can assign to all the same options and you can give an array of height for all of them at the same time when adding to the task pile.
+
 # Achieve phase reconstruction
+
+This is done in the Synchro Settings of the Interface. You can declare the acquisition frequency and the actuation frequency. Alternatively, you can provide a folder with mat-files containing the TTL recording of the acquisition synchronization and the actuation frequency. Then provide the number of phases needed. The software will determine to which bin belong each image pair and perform cumulative cross-correlation for all image pairs belonging to the same bin.
 
  
